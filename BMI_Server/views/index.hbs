@@ -1,0 +1,24 @@
+
+
+{{!-- URL to run webpage: localhost:3000 --}}
+
+
+{{!-- Homepage --}}
+
+    <h1>Body mass index calculator</h1>
+     
+
+    <form action="/calculate_bmi">
+
+        {{!-- HTML for homepage --}}
+
+        <label for="height-input">Height</label>
+        <input name="height" type='number' step='0.1' min="0.1"  id="height-input">
+        <br>
+
+        <label for="weight-input">Weight in kilograms</label>
+        <input name="weight" type='number' step='0.1' min="0.1" id="weight-input">
+        <br>
+
+        <button type="submit">Calculate!</button>
+    </form>
